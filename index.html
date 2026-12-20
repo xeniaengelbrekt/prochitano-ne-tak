@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="ПРОЧИТАНО НЕ ТАК — библиотека о когнитивных феноменах, читательском опыте и мышлении литературных героев.">
+  <title>ПРОЧИТАНО НЕ ТАК</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ПРОЧИТАНО НЕ ТАК — главная">ПРОЧИТАНО НЕ ТАК</a>
+  </header>
+
+  <main id="app">
+    <section class="home-view" id="home-view">
+      <section class="intro" aria-labelledby="page-title">
+        <h1 id="page-title">ПРОЧИТАНО НЕ ТАК</h1>
+        <p class="intro-text">Исследуй, как мысли и убеждения влияют на восприятие событий, поступков и отношений. Здесь понятия когнитивно-поведенческой терапии раскрываются через повседневный и читательский опыт, а также через мышление литературных героев.</p>
+        <button class="random-button" id="random-card-button" type="button">
+          <span>СЛУЧАЙНАЯ КАРТОЧКА</span><span class="random-arrow" aria-hidden="true">↗</span>
+        </button>
+      </section>
+
+      <section class="sections-section" id="sections" aria-labelledby="sections-title">
+        <h2 id="sections-title">ТЕМАТИЧЕСКИЕ РАЗДЕЛЫ</h2>
+        <div class="section-grid" id="section-grid"></div>
+      </section>
+    </section>
+
+    <section class="section-view" id="section-view" hidden>
+      <div class="view-heading">
+        <h1 id="section-title"></h1>
+        <p class="view-description" id="section-description"></p>
+      </div>
+      <div class="card-grid" id="card-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="card-view" id="card-view" hidden>
+      <div class="card-detail-layout">
+        <div class="cover-placeholder" id="card-cover" aria-label="Обложка карточки">
+          <span class="cover-label">ОБЛОЖКА</span>
+          <span class="cover-number" id="cover-number">01</span>
+          <span class="cover-caption">ИЗОБРАЖЕНИЕ БУДЕТ ДОБАВЛЕНО</span>
+        </div>
+        <article class="card-content">
+          <h1 id="card-title"></h1>
+          <div class="card-body" id="card-body"></div>
+          <div class="card-actions">
+            <button class="random-button" id="another-random-button" type="button">
+              <span>СЛУЧАЙНАЯ КАРТОЧКА</span><span class="random-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="return-button" id="card-return-button" type="button">ВЕРНУТЬСЯ НАЗАД</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Служебные ссылки">
+    <button id="help-button" type="button">СПРАВКА</button>
+    <button id="about-button" type="button">ОБ АВТОРЕ</button>
+  </footer>
+
+  <dialog class="info-dialog" id="help-dialog" aria-labelledby="help-title">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Закрыть">×</button>
+    <h2 id="help-title">СПРАВКА</h2>
+    <p>Выбери тематический раздел и открой карточку, чтобы познакомиться с понятием, сопоставить его с собственным читательским опытом и исследовать мышление литературного персонажа.</p>
+    <p>Вопросы помогают размышлять, а не проверяют тебя на наличие психологических проблем. Визуальные задания — творческая практика, а не диагностика.</p>
+  </dialog>
+
+  <dialog class="info-dialog" id="about-dialog" aria-labelledby="about-title">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Закрыть">×</button>
+    <h2 id="about-title">ОБ АВТОРЕ</h2>
+    <p>«ПРОЧИТАНО НЕ ТАК» — авторский психообразовательный проект на пересечении когнитивно-поведенческого подхода, психологии чтения и визуального исследования.</p>
+    <p>Информация об авторе и контакты будут добавлены позднее.</p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
