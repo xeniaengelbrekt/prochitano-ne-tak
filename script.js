@@ -286,7 +286,7 @@ const cardDetails = {
   }
 };
 
-// Обложки первой печатной части. Остальные разделы пока остаются без изображений.
+// Обложки всех карточек. Имена файлов соответствуют идентификаторам карточек.
 const cardCovers = {
   'overgeneralization': 'assets/covers/overgeneralization.webp',
   'all-or-nothing': 'assets/covers/all-or-nothing.webp',
@@ -299,7 +299,24 @@ const cardCovers = {
   'personalization': 'assets/covers/personalization.webp',
   'selective-abstraction': 'assets/covers/selective-abstraction.webp',
   'magnification-minimization': 'assets/covers/magnification-minimization.webp',
-  'should-statements': 'assets/covers/should-statements.webp'
+  'should-statements': 'assets/covers/should-statements.webp',
+  'core-beliefs': 'assets/covers/core-beliefs.webp',
+  'intermediate-beliefs': 'assets/covers/intermediate-beliefs.webp',
+  'rules-assumptions': 'assets/covers/rules-assumptions.webp',
+  'rumination': 'assets/covers/rumination.webp',
+  'worry': 'assets/covers/worry.webp',
+  'uncertainty': 'assets/covers/uncertainty.webp',
+  'perfectionism': 'assets/covers/perfectionism.webp',
+  'avoidance': 'assets/covers/avoidance.webp',
+  'safety-behaviors': 'assets/covers/safety-behaviors.webp',
+  'reassurance-seeking': 'assets/covers/reassurance-seeking.webp',
+  'emotional-avoidance': 'assets/covers/emotional-avoidance.webp',
+  'self-criticism': 'assets/covers/self-criticism.webp',
+  'cognitive-triad': 'assets/covers/cognitive-triad.webp',
+  'restructuring': 'assets/covers/restructuring.webp',
+  'reappraisal': 'assets/covers/reappraisal.webp',
+  'metacognition': 'assets/covers/metacognition.webp',
+  'behavioral-experiment': 'assets/covers/behavioral-experiment.webp'
 };
 
 const allCards = sections.flatMap(section => section.cards.map(([id, title], index) => ({
